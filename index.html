@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carlos Yahir Fuentes | Ing. Geomática</title>
+    
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛰️</text></svg>">
+
+    <meta property="og:title" content="Portafolio de Carlos Yahir | Ing. Geomática">
+    <meta property="og:description" content="Especialista en SIG, Fotogrametría, Drones y Desarrollo Web Geoespacial. Mira mis proyectos.">
+    <meta property="og:image" content="perfil02.jpeg">
+    <meta property="og:type" content="website">
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div id="map-background"></div>
+        <div class="hero-content">
+            
+            <img src="perfil02.jpeg" alt="Carlos Yahir" class="profile-img"> 
+            
+            <h1>Carlos Yahir Fuentes Morales</h1>
+            
+            <div class="hero-subtitle">
+                <span><i class="fas fa-satellite-dish"></i> Ing. en Geomática</span>
+                <span><i class="fas fa-map-marked-alt"></i> Analista SIG</span>
+                <span><i class="fas fa-helicopter"></i> Drones</span>
+            </div>
+
+            <p>Profesional proactivo apasionado por la eficiencia geoespacial. Especialista en Fotogrametría, LiDAR, GNSS y Desarrollo Web GIS.</p>
+
+            <div class="hero-buttons">
+                <a href="#contacto" class="btn btn-primary">
+                    <i class="fas fa-paper-plane"></i> Contactar
+                </a>
+                
+                <a href="CV_Carlos_Fuentes.pdf" download="CV_Carlos_Fuentes.pdf" class="btn btn-outline">
+                    <i class="fas fa-file-pdf"></i> Descargar CV
+                </a>
+
+                <a href="#proyectos" class="btn btn-dark">
+                    <i class="fas fa-laptop-code"></i> Ver Proyectos
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="container main-content">
+        
+        <section id="experiencia">
+            <h2 class="section-title"><i class="fas fa-briefcase"></i> Experiencia Profesional</h2>
+
+            <div class="card job-card">
+                <div class="job-header">
+                    <div class="job-role">
+                        <h3><i class="fas fa-laptop-code"></i> Analista SIG</h3>
+                        <span class="company"><i class="far fa-building"></i> ICIPLAM - Tuxtla Gutiérrez</span>
+                    </div>
+                    <div class="job-date"><i class="far fa-calendar-alt"></i> Sep 2020 - Dic 2025</div>
+                </div>
+                <ul>
+                    <li><i class="fas fa-check"></i> Gestión y análisis de información geográfica y cartografía temática.</li>
+                    <li><i class="fas fa-check"></i> Fotogrametría con drones (PPK), modelos digitales y nubes de puntos.</li>
+                    <li><i class="fas fa-check"></i> Implementación de servicios WMS con GeoServer y visualización en Potree.</li>
+                    <li><i class="fas fa-check"></i> Generación de geoportales piloto usando IA (Vibe Coding).</li>
+                </ul>
+            </div>
+
+            <div class="card job-card">
+                <div class="job-header">
+                    <div class="job-role">
+                        <h3><i class="fas fa-route"></i> Consultor Externo</h3>
+                        <span class="company"><i class="far fa-building"></i> Urbanamente - Guadalajara</span>
+                    </div>
+                    <div class="job-date"><i class="far fa-calendar-alt"></i> Sep 2024 - Dic 2024</div>
+                </div>
+                <ul>
+                    <li><i class="fas fa-check"></i> Análisis espacial y levantamientos fotogramétricos en Cocula.</li>
+                    <li><i class="fas fa-check"></i> Levantamiento topográfico con equipo GNSS y postproceso RINEX.</li>
+                </ul>
+            </div>
+            
+            <div class="card job-card">
+                <div class="job-header">
+                    <div class="job-role">
+                        <h3><i class="fas fa-tripadvisor"></i> Auxiliar de Topografía</h3>
+                        <span class="company"><i class="fas fa-user-tie"></i> Ing. Benito Javier Domínguez V.</span>
+                    </div>
+                    <div class="job-date"><i class="far fa-calendar-alt"></i> Oct 2019 - Ene 2020</div>
+                </div>
+                <ul>
+                    <li><i class="fas fa-check"></i> Apoyo en levantamientos topográficos con estación total.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="proyectos" style="margin-top: 60px;">
+            <h2 class="section-title"><i class="fas fa-globe"></i> Portafolio de Geoportales</h2>
+            <p style="text-align: center; margin-bottom: 30px; color: #666;">Aplicaciones web desarrolladas e implementadas personalmente:</p>
+            
+            <div class="projects-grid">
+                <div class="card project-card">
+                    <div class="project-icon"><i class="fas fa-calculator"></i></div>
+                    <h3>Geocalc</h3>
+                    <p>Herramienta web para cálculos de coordenadas y transformaciones geodésicas en tiempo real.</p>
+                    <a href="https://yahirsig.github.io/Geocalc/" target="_blank" class="btn btn-project">
+                        Ir al Proyecto <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+
+                <div class="card project-card">
+                    <div class="project-icon"><i class="fas fa-stopwatch"></i></div>
+                    <h3>Isocronas</h3>
+                    <p>Análisis de accesibilidad y tiempos de viaje sobre mapas interactivos para estudios urbanos.</p>
+                    <a href="https://yahirsig.github.io/Isocronas/" target="_blank" class="btn btn-project">
+                        Ir al Proyecto <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+
+                <div class="card project-card">
+                    <div class="project-icon"><i class="fas fa-users-viewfinder"></i></div>
+                    <h3>Censo Geomática 2025</h3>
+                    <p>Plataforma para el registro y visualización espacial de egresados y profesionales del sector.</p>
+                    <a href="https://yahirsig.github.io/censo-geomatica-2025/" target="_blank" class="btn btn-project">
+                        Ir al Proyecto <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="educacion" style="margin-top: 60px;">
+            <h2 class="section-title"><i class="fas fa-graduation-cap"></i> Educación</h2>
+             <div class="card job-card education-card">
+                <div class="job-header">
+                    <div class="job-role">
+                        <h3>Licenciatura en Ingeniería en Geomática</h3>
+                        <span class="company"><i class="fas fa-university"></i> Universidad de Ciencias y Artes de Chiapas</span>
+                    </div>
+                    <div class="job-date"><i class="far fa-calendar-alt"></i> 2017 - 2021</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" style="margin-top: 60px;">
+            <h2 class="section-title"><i class="fas fa-layer-group"></i> Stack Tecnológico</h2>
+            <div class="skills-grid">
+                <div class="skill-item card">
+                    <i class="fas fa-globe-americas skill-icon"></i>
+                    <h3>GIS Desktop</h3>
+                    <p>ArcGIS & QGIS (90%)</p>
+                </div>
+                <div class="skill-item card">
+                    <i class="fas fa-cubes skill-icon"></i>
+                    <h3>Fotogrametría</h3>
+                    <p>Agisoft Metashape (90%)</p>
+                </div>
+                <div class="skill-item card">
+                    <i class="fas fa-code skill-icon"></i>
+                    <h3>Web GIS</h3>
+                    <p>Leaflet, Potree, GeoServer</p>
+                </div>
+                <div class="skill-item card">
+                    <i class="fas fa-drafting-compass skill-icon"></i>
+                    <h3>CAD</h3>
+                    <p>AutoCAD, CivilCAD</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer id="contacto" class="contact-bar">
+        <h2><i class="fas fa-address-card"></i> Contacto</h2>
+        <div class="contact-info">
+            <p><i class="fas fa-map-marker-alt"></i> Tuxtla Gutiérrez, Chiapas, México</p>
+            <p><a href="tel:+529613210848"><i class="fas fa-phone-alt"></i> 961 321 0848</a></p>
+            <p><a href="mailto:carlosyahirfuentesmorales@gmail.com"><i class="fas fa-envelope"></i> carlosyahirfuentesmorales@gmail.com</a></p>
+        </div>
+        
+        <div class="contact-socials">
+            <a href="https://github.com/YahirSIG" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="mailto:carlosyahirfuentesmorales@gmail.com" aria-label="Email"><i class="fas fa-at"></i></a>
+            <a href="https://www.facebook.com/furcio1404" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+        </div>
+        <p class="copyright">© 2025 Carlos Yahir Fuentes Morales</p>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
